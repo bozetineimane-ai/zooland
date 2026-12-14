@@ -1,0 +1,58 @@
+/* ================= TABLEAUX ================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+table th,
+table td {
+    border: 1px solid #e3ebf2;
+    padding: 12px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+table th {
+    background: #e9f2f8;
+    color: #1f5f8b;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background: #fafcfe;
+}
+
+table tr:hover {
+    background: #f1f7fb;
+}
+
+table a {
+    color: #1f5f8b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* Bloc si aucun résultat */
+.aucun-resultat {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8d7da;
+    color: #842029;
+    border-radius: 8px;
+}
+
+/* Responsive tableau */
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+}
